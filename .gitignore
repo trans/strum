@@ -1,0 +1,15 @@
+# Dependencies
+lib/
+shard.lock
+
+# Build artifacts
+bin/
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store

@@ -1,0 +1,13 @@
+name: strum
+version: 0.1.0
+
+authors:
+  - Thomas Sawyer <transfire@gmail.com>
+
+crystal: ">= 1.18.2"
+
+license: MIT
+
+description: |
+  Structured Markdown - Convert between JSON/Crystal structures and Markdown documents
+  with sections, metadata, and formatted content (checklists, tables, etc.)
